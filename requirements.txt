@@ -1,0 +1,8 @@
+faster-whisper==1.2.1
+mss==10.1.0
+numpy==2.4.1
+pillow==12.1.0
+PyAutoGUI==0.9.54
+pynput==1.8.1
+RapidFuzz==3.14.3
+sounddevice==0.5.3
